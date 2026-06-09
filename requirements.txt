@@ -1,0 +1,39 @@
+# ── Web Framework ─────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+
+# ── Database ──────────────────────────────────────────────────────
+sqlalchemy[asyncio]
+aiosqlite
+alembic
+
+# ── Auth ──────────────────────────────────────────────────────────
+python-jose[cryptography]
+passlib[bcrypt]
+
+# ── Settings ──────────────────────────────────────────────────────
+pydantic[email]
+pydantic-settings
+python-dotenv
+
+# ── Document Processing ───────────────────────────────────────────
+pdfplumber
+pypdf
+python-docx
+
+# ── AI / ML ───────────────────────────────────────────────────────
+sentence-transformers
+faiss-cpu
+numpy
+
+# ── LLM ───────────────────────────────────────────────────────────
+transformers
+torch
+huggingface_hub
+
+# ── HTTP / Testing ────────────────────────────────────────────────
+httpx
+pytest
+pytest-asyncio
+anyio
